@@ -89,6 +89,8 @@ Dynamic Expression
 @activity('Metadata').output.childItems
 ```
 
+![image alt](https://github.com/sachindav111/Indian_Box_Office_Collection__2014_2024/blob/61a56c3efc6ad1ad578a01b601cec5aea094776a/images/Bronze%20layer%20Pipeline.png)
+
 ---
 
 ## 📥 Copy Data Activity
