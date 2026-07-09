@@ -386,37 +386,23 @@ Sends email notifications for
 
 ---
 
+![image alt](https://github.com/sachindav111/Indian_Box_Office_Collection__2014_2024/blob/06a5568d2b3c54494c842b0c80d77e8628dbcfb7/images/Pipeline%20Orcastration.png)
+
+
 # 📁 Project Structure
 
 ```text
-Indian-Cinema-Analytics
+Indian_Box_Office_Collection__2014_2024
 │
-├── 📂 Bronze Layer
-│   └── indiancinema_2014_2024
+├── Source_Row_Files (52 .csv file)
 │
-├── 📂 Silver Layer
-│   └── silver_indiancinematable
+├── Images
 │
-├── 📂 Gold Layer
-│   ├── fact_cinema
-│   ├── dim_date
-│   ├── dim_director
-│   ├── dim_ott
-│   ├── dim_lead_actress
-│   ├── dim_industry
-│   └── dim_genre
+├── Silver_Notebook.ipynb
 │
-├── 📂 Pipelines
-│   ├── FullLoad_Pipeline
-│   └── Orchestration_Pipeline
+├── Gold_Notebook.ipynb
 │
-├── 📂 Notebooks
-│   ├── Silver_Notebook
-│   └── Gold_Notebook
-│
-├── 📂 Semantic Model
-│
-└── 📂 Power BI Dashboard
+└── README.md
 ```
 
 ---
