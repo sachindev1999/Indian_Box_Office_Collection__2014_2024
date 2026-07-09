@@ -293,6 +293,8 @@ SUM(fact_cinema[Worldwide_Collection_in_Crores]) &
 " Cr"
 ```
 
+![image alt](https://github.com/sachindav111/Indian_Box_Office_Collection__2014_2024/blob/78cfdfd053f36e3178d7331409254001bfe02866/images/Star%20schema%20with%20Dax%20mesures.png)
+
 ---
 
 # 📊 Step 5: Power BI Dashboard
@@ -319,6 +321,9 @@ The dashboard was connected directly to the Semantic Model.
 - OTT Platform Analysis
 
 ---
+
+![image alt](https://github.com/sachindav111/Indian_Box_Office_Collection__2014_2024/blob/78cfdfd053f36e3178d7331409254001bfe02866/images/PowerBI%20Dashboard.png)
+
 
 # ⚙️ Step 6: Pipeline Orchestration
 
